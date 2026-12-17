@@ -3,8 +3,7 @@
 import os
 
 ENTRY = (
-    "My train came on time for once, so I assumed it was the wrong one "
-    "and let it leave."
+    "I was on time, but you were in the lift, so I waited for the next one."
 )
 
 
