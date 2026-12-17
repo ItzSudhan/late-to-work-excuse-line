@@ -3,7 +3,8 @@
 import os
 
 ENTRY = (
-    "I was on time, but you were in the lift, so I waited for the next one."
+    "I was here at 8:58, but you were in the lift, so I waited for the next "
+    "one."
 )
 
 
