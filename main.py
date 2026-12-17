@@ -2,7 +2,10 @@
 
 import os
 
-ENTRY = "The bus was on time, which threw me completely."
+ENTRY = (
+    "My train came on time for once, so I assumed it was the wrong one "
+    "and let it leave."
+)
 
 
 def main() -> None:
