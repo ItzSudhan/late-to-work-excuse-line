@@ -3,8 +3,8 @@
 import os
 
 ENTRY = (
-    "I was here at 8:58, but you were in the lift, so I waited for the next "
-    "one."
+    "I got in the lift with the CEO and couldn't think of a reason to get "
+    "out, so I've been to every floor twice."
 )
 
 
