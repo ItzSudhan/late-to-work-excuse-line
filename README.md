@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-the-funniest-excuse-for-4bdd24cf/ItzSudhan/late-to-work-excuse-line/rank.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-one-line-the-funniest-excuse-for-4bdd24cf/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-90-1758-one-line-the-funniest-excuse-for-4bdd24cf)
 [![reward](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-the-funniest-excuse-for-4bdd24cf/ItzSudhan/late-to-work-excuse-line/reward.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-one-line-the-funniest-excuse-for-4bdd24cf?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-90-1758-one-line-the-funniest-excuse-for-4bdd24cf)
 
-An entry for "One Line: The Funniest Excuse for Being Late to Work": `main.py` writes to `entry.txt` one short excuse that was on time right up until the boss got in the lift.
+An entry for "One Line: The Funniest Excuse for Being Late to Work": `main.py` writes to `entry.txt` one short excuse that was on time right up until the CEO got in the lift.
 
 ## Run it
 

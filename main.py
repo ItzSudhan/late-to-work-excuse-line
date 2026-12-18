@@ -3,8 +3,8 @@
 import os
 
 ENTRY = (
-    "I got in the lift with the CEO and couldn't think of a reason to get "
-    "out, so I've been to every floor twice."
+    "I shared the lift with the CEO, panicked, got out where she did, and "
+    "accidentally sat through a board meeting."
 )
 
 
